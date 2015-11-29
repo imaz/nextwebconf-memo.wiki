@@ -1,1 +1,1 @@
-Welcome to the nextwebconf-memo wiki!
+NextWebConfのメモ置き場
